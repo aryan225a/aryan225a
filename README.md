@@ -61,8 +61,8 @@
 
 🔹 **Nyay Mitra – Full-Stack Legal AI Platform**  
 FastAPI | Node.js (Express) | Gemini | LangChain | LlamaIndex | MongoDB | Docker  
-* Architected "**Nyay Mitra**", a **jurisdiction-aware legal AI platform** with an **AI agent** specialized for the **Indian legal system**.
-* Performing multi-tool, multilingual orchestration for deep document analysis (RAG) and managed via a secure Node.js API gateway.
+* Architected "**Nyay Mitra**", a **jurisdiction-aware legal AI platform** for the **Indian legal domain**, built using **LangGraph-based multi-agent orchestration**, enabling **RAG-driven document analysis** and **contextual legal reasoning**.
+* Designed a **scalable full-stack architecture** with a Python AI backend and Node.js API gateway, incorporating **persistent memory** and **real-time processing** for intelligent legal query handling.
 
 🔹 **Sarathi – RAG Chatbot with LangGraph**  
 Grok | Gemini | LlamaIndex | Streamlit  
