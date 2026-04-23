@@ -121,8 +121,8 @@
 - 🔐 Role-based access + persistent memory via PostgreSQL + Prisma
 - ⚡ Dual-backend: Python AI inference + Node.js API gateway
 
-[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://github.com/aryan225a)
-[![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge&logo=github)](https://github.com/aryan225a)
+[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://www.legalai.software/)
+[![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge&logo=github)](https://github.com/LegalAI-tech)
 
 </td>
 <td width="50%" valign="top">
@@ -137,8 +137,8 @@
 - 📄 HuggingFace embeddings for efficient vector management
 - 🖥️ Streamlit UI with file upload + chat history visualization
 
-[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://github.com/aryan225a)
-[![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge&logo=github)](https://github.com/aryan225a)
+[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://aryan195a-langgraph-rag-chatbot.hf.space/)
+[![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge&logo=github)](https://github.com/aryan225a/Sarathi-A-LangGraph-RAG-based-Chatbot)
 
 </td>
 </tr>
@@ -155,8 +155,8 @@
 - 🌍 Deployed on **HuggingFace** (backend) + **Vercel** (frontend)
 - 📊 Interactive React dashboard for medical image visualization
 
-[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://github.com/aryan225a)
-[![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge&logo=github)](https://github.com/aryan225a)
+[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://skinartify-frontend.vercel.app/)
+[![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge&logo=github)](https://github.com/Team-HackART)
 
 </td>
 <td width="50%" valign="top">
