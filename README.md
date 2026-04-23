@@ -189,7 +189,7 @@
 
 <br/>
 
-![UNDER REVIEW](https://img.shields.io/badge/STATUS-UNDER_REVIEW-FFD21E?style=for-the-badge&labelColor=0d1117);
+![UNDER REVIEW](https://img.shields.io/badge/STATUS-UNDER_REVIEW-FFD21E?style=for-the-badge&labelColor=0d1117)
 ![CONFERENCE](https://img.shields.io/badge/VENUE-IEM--ICDC_2026-7ee8fa?style=for-the-badge&labelColor=0d1117)
 
 <br/>
