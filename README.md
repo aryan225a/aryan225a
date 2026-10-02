@@ -33,7 +33,7 @@
 │  Name     →  Tejasvi Aryan          │
 │  Role     →  AI & ML Engineer       │
 │  Degree   →  B.Tech CSE (IoT)       │
-│  CGPA     →  9.11 / 10              │
+│  CGPA     →  9.0 / 10              │
 │  College  →  IEM, Kolkata           │
 └─────────────────────────────────────┘
 ```
