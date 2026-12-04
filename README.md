@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1a2e,100:0f3460&height=240&section=header&text=Tejasvi%20Aryan&fontSize=78&fontColor=00d4ff&animation=fadeIn&fontAlignY=42&desc=AI-ML%20%26%20Generative%20AI%20Engineer%20%7C%20AI%20Agents%20%7C%20LLMs%20%7C%20RAG&descAlignY=62&descSize=19&descColor=7ee8fa&stroke=00d4ff&strokeWidth=1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1a2e,100:0f3460&height=240&section=header&text=Tejasvi%20Aryan&fontSize=78&fontColor=00d4ff&animation=fadeIn&fontAlignY=42&desc=AI-ML%20%26amp%3B%20Generative%20AI%20Engineer%20%7C%20AI%20Agents%20%7C%20LLMs%20%7C%20RAG&descAlignY=62&descSize=19&descColor=7ee8fa&stroke=00d4ff&strokeWidth=1"/>
 </div>
 
 <div align="center">
@@ -249,6 +249,16 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryan225a&layout=donut-vertical&langs_count=10&theme=algolia&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5"/>
+</div>
+
+
+<div align="center">
+  <img height="165" src="./profile/stats.svg" alt="GitHub Stats"/>
+  <img height="165" src="https://demolab.com" alt="GitHub Streak"/>
+</div>
+
+<div align="center">
+  <img src="./profile/top-langs.svg" alt="Top Languages"/>
 </div>
 
 ---
