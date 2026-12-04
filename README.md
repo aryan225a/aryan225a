@@ -249,7 +249,6 @@
 
 <div align="center">
   <img height="165" src="./profile/stats.svg" alt="GitHub Stats"/>
-  <img height="165" src="https://demolab.com" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
