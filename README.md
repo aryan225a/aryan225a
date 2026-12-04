@@ -128,7 +128,7 @@
 * 🧠 Persistent conversational and **matter-level workspace memory**
 * ⚡ **Dual-backend architecture** with Node.js for application/persistence and FastAPI for AI processing
 
-[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://www.legalai.software/)
+[![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://www.légalai.software/)
 [![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge\&logo=github)](https://github.com/LegalAI-tech)
 
 </td>
