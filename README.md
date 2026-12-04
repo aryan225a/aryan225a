@@ -267,7 +267,7 @@
 
 <br/>
 
-**📫 Reach me:**  [LinkedIn](https://www.linkedin.com/in/tejasvi-aryan-27206428b)  ·  [HuggingFace](https://huggingface.co/aryan195a)  ·  [Kaggle](https://www.kaggle.com/tejasviaryan19)
+**📫 Reach me:**  [LinkedIn](https://www.linkedin.com/in/tejasvi-aryan-27206428b)  ·  [Gmail](tejasviaryan225@gmail.com)
 
 <br/>
 
