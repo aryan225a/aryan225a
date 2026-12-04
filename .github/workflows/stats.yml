@@ -12,14 +12,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Generate Stats Card
-        uses: anuraghazra/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
           options: username=aryan225a&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Generate Top Languages Card
-        uses: anuraghazra/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           options: username=aryan225a&layout=donut-vertical&langs_count=10&theme=algolia&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5
