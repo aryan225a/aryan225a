@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=19\&duration=2800\&pause=900\&color=00D4FF\&center=true\&vCenter=true\&width=660\&lines=🤖+AI+Agents+%7C+Multi-Agent+Systems+%7C+LangGraph;🧠+LLMs+%7C+RAG+Pipelines+%7C+Prompt+Engineering;👁️+Computer+Vision+%7C+YOLO+%7C+CNNs;📄+Researcher+%40+IEM-ICDC+2026;⚡+End-to-End+AI+%26+Software+Engineering)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=19\&duration=2800\&pause=900\&color=00D4FF\&center=true\&vCenter=true\&width=660\&lines=AI+Agents+%7C+Multi-Agent+Systems+%7C+LangGraph;LLMs+%7C+RAG+Pipelines+%7C+Prompt+Engineering+Computer+Vision+%7C+YOLO+%7C+CNNs;Researcher+%40+IEM-ICDC+2026;End-to-End+AI+%26+Software+Engineering)](https://git.io/typing-svg)
 
 </div>
 
@@ -20,13 +20,13 @@
 
 ---
 
-## ⚡ About Me
+## About Me
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧑‍💻 Who Am I?
+### Who Am I?
 
 ```
 ┌─────────────────────────────────────┐
@@ -40,22 +40,22 @@
 
 **Work Experience:**
 
-* 🏗️ Project Intern — YaaS Multi-Agent Platform  @ **IEM GenAI Industry Community**
-* 🔬 Research Intern @ **IEM GenAI CoE Research Community**
-* 📝 Research Paper Presented @ **IEM-ICDC 2026**
+* Project Intern — YaaS Multi-Agent Platform  @ **IEM GenAI Industry Community**
+* Research Intern @ **IEM GenAI CoE Research Community**
+* Research Paper Presented @ **IEM-ICDC 2026**
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 What I Build
+### What I Build
 
 | Area                | Focus                                       |
 | ------------------- | ------------------------------------------- |
-| 🤖 Agentic AI       | AI agents, multi-agent systems, LangGraph   |
-| 🧠 LLM Systems      | LLMs, RAG, orchestration, memory            |
-| 🔍 NLP / GenAI      | Prompt engineering, embeddings, document AI |
-| 👁️ Computer Vision | CNNs, YOLO, OpenCV, medical imaging         |
-| 🌐 Backend & APIs   | FastAPI, Flask, REST APIs, Docker           |
+|    Agentic AI       | AI agents, multi-agent systems, LangGraph   |
+|    LLM Systems      | LLMs, RAG, orchestration, memory            |
+|    NLP / GenAI      | Prompt engineering, embeddings, document AI |
+|    Computer Vision  | CNNs, YOLO, OpenCV, medical imaging         |
+|    Backend & APIs   | FastAPI, Flask, REST APIs, Docker           |
 
 </td>
 </tr>
@@ -63,7 +63,7 @@
 
 ---
 
-## 🛠️ Tech Arsenal
+## Tech Arsenal
 
 <div align="center">
 
@@ -111,7 +111,7 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
@@ -123,10 +123,10 @@
 
 > 🏛️ Agentic AI legal assistant for the Indian legal domain
 
-* 🕸️ **Multi-agent LangGraph architecture** for legal chat, RAG and document analysis
-* 📚 **Adaptive RAG** with ChromaDB and Gemini embeddings for legal documents
-* 🧠 Persistent conversational and **matter-level workspace memory**
-* ⚡ **Dual-backend architecture** with Node.js for application/persistence and FastAPI for AI processing
+*  **Multi-agent LangGraph architecture** for legal chat, RAG and document analysis
+*  **Adaptive RAG** with ChromaDB and Gemini embeddings for legal documents
+*  Persistent conversational and **matter-level workspace memory**
+*  **Dual-backend architecture** with Node.js for application/persistence and FastAPI for AI processing
 
 [![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://www.légalai.software/)
 [![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge\&logo=github)](https://github.com/LegalAI-tech)
@@ -140,10 +140,10 @@
 
 > 💬 Document-aware conversational RAG chatbot with dynamic context management
 
-* 🔍 **Document-aware RAG** using LlamaIndex and HuggingFace embeddings
-* 🧠 LangGraph-based **conditional routing** between RAG and general chat
-* 📄 PDF/TXT upload with contextual retrieval and bounded context construction
-* 🔄 Multi-LLM support with **Grok via OpenRouter and Gemini**
+*  **Document-aware RAG** using LlamaIndex and HuggingFace embeddings
+*  LangGraph-based **conditional routing** between RAG and general chat
+*  PDF/TXT upload with contextual retrieval and bounded context construction
+*  Multi-LLM support with **Grok via OpenRouter and Gemini**
 
 [![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://aryan195a-langgraph-rag-chatbot.hf.space/)
 [![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge\&logo=github)](https://github.com/aryan225a/Sarathi-A-LangGraph-RAG-based-Chatbot)
@@ -159,10 +159,10 @@
 
 > 🔬 AI-powered skin lesion classification with clinical confidence scoring
 
-* 🧬 Fine-tuned **DenseNet121** for 7-class skin lesion classification
-* ⚡ Real-time predictions with confidence scoring
-* 🌍 Deployed backend + frontend for accessible inference
-* 📊 Interactive interface for medical image analysis
+*  Fine-tuned **DenseNet121** for 7-class skin lesion classification
+*  Real-time predictions with confidence scoring
+*  Deployed backend + frontend for accessible inference
+*  Interactive interface for medical image analysis
 
 [![Live](https://img.shields.io/badge/🌐_Live_Demo-00d4ff?style=for-the-badge)](https://skinartify-frontend.vercel.app/)
 [![Code](https://img.shields.io/badge/📂_Source-181717?style=for-the-badge\&logo=github)](https://github.com/Team-HackART)
@@ -176,10 +176,10 @@
 
 > 🔐 Privacy-first productivity system with local activity tracking and AI insights
 
-* 🖥️ Tracks browsing activity locally using **ActivityWatch**
-* ⚙️ Automates hourly data collection using **n8n**
-* 📊 Stores and analyzes activity data through **Google Sheets**
-* 🧠 Generates personalized productivity insights using **Gemini AI**
+*  Tracks browsing activity locally using **ActivityWatch**
+*  Automates hourly data collection using **n8n**
+*  Stores and analyzes activity data through **Google Sheets**
+*  Generates personalized productivity insights using **Gemini AI**
 
 </td>
 </tr>
@@ -187,7 +187,7 @@
 
 ---
 
-## 📜 Research & Publication
+## Research & Publication
 
 <div align="center">
 
@@ -206,13 +206,13 @@
 
 <br/>
 
-|      🏷️ Field      | 📌 Details                                                          |
+|        Field        |   Details                                                           |
 | :-----------------: | :------------------------------------------------------------------ |
-|    👤 **Author**    | Tejasvi Aryan                                                       |
-| 🏛️ **Affiliation** | IEM GenAI CoE Research Community                                    |
-|  🎤 **Conference**  | IEM-ICDC 2026                                                       |
-|     🔬 **Topic**    | Efficient LLMs · State Space Models · Hybrid Architectures          |
-|    📅 **Status**    | Accepted & Presented @ IEM-ICDC 2026 · Springer Publication Pending |
+|       **Author**    | Tejasvi Aryan                                                       |
+|     **Affiliation** | IEM GenAI CoE Research Community                                    |
+|     **Conference**  | IEM-ICDC 2026                                                       |
+|        **Topic**    | Efficient LLMs · State Space Models · Hybrid Architectures          |
+|       **Status**    | Accepted & Presented @ IEM-ICDC 2026 · Springer Publication Pending |
 
 <br/>
 
@@ -228,7 +228,7 @@
 
 ---
 
-## 🏅 Hackathons & Achievements
+<!-- ## 🏅 Hackathons & Achievements
 
 |  🏆 | Achievement    | Details                               |
 | :-: | -------------- | ------------------------------------- |
@@ -238,9 +238,9 @@
 | 🚀 | **Finalist** | Eureka Hackathon |
 | 💻 | **600+** | DSA Problems Solved Across Multiple Coding Platforms |
 
----
+--- -->
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
   <img height="175em" src="https://streak-stats.demolab.com?user=aryan225a&theme=algolia&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff"/>
