@@ -52,10 +52,10 @@
 | Area                | Focus                                       |
 | ------------------- | ------------------------------------------- |
 |    Agentic AI       | AI agents, multi-agent systems, LangGraph   |
-|    LLM Systems      | LLMs, RAG, orchestration, memory            |
-|    NLP / GenAI      | Prompt engineering, embeddings, document AI |
-|    Computer Vision  | CNNs, YOLO, OpenCV, medical imaging         |
-|    Backend & APIs   | FastAPI, Flask, REST APIs, Docker           |
+|    LLM Systems      | LLMs, RAG, LangChain, LlamaIndex            |
+|   Machine Learning  | Deep learning, YOLO, computer vision        |
+|   Backend & APIs    | Python, FastAPI, REST APIs, Docker          |
+| Databases & Storage | PostgreSQL, MySQL, MongoDB, ChromaDB        |
 
 </td>
 </tr>
